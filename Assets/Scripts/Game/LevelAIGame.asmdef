@@ -1,0 +1,22 @@
+{
+    "name": "LevelAIGame",
+    "rootNamespace": "LevelGen.Game",
+    "references": [
+        "GameCore",
+        "LevelAI",
+        "LevelAIUnity",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI",
+        "Unity.InputSystem",
+        "NativeGallery.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1d9a4d9379b6564c9869f5a1892007e, type: 3}
+  m_Name: LevelAIConfig
+  m_EditorClassIdentifier: LevelAIUnity::LevelGen.Unity.LevelAIConfigAsset
+  Config:
+    Curve:
+      TotalLevels: 50
+      StartDifficulty: 0.12
+      EndDifficulty: 0.6
+      BossEvery: 10
+      BossBonus: 0.18
+      RelaxDrop: 0.14
+      IntroDrop: 0.08
+      Wobble: 0.03
+      AnchorFrom: 5
+      IceFrom: 1
+      BlockFrom: 2
+      LockFrom: 1
+      BombFrom: 2
+      LockChance: 0.3
+      BombChance: 0.25
+      BoardWidth: 6
+      BoardHeight: 6
+    Rules:
+      MinStrongWin: 0.04
+      MaxWeakWin: 0.9
+      MinSkillGap: 0.08
+      MaxLuck: 0.35
+      MinQuality: 0.35
+      DifficultyTolerance: 0.08
+    Optimizer:
+      Population: 16
+      Generations: 10
+      Elite: 3
+      TournamentSize: 3
+      FinalCandidates: 3
+      RefineIterations: 6
+      FastGamesRandom: 40
+      FastGamesGreedy: 24
+      FullGamesRandom: 60
+      FullGamesGreedy: 40
+      FullGamesStrong: 24
+      StrongRollouts: 6
+      StrongTopK: 6
+      Seed: 12345
+      MaxThreads: 0
+    FirstIndex: 0
+    Count: 50
